@@ -5,3 +5,4 @@ tailwindcss
 theme/static_src/dist/
 
 theme/**/__pycache__/
+__pycache__/
