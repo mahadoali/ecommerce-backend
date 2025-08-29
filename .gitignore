@@ -7,3 +7,4 @@ static/css/dist/
 
 theme/**/__pycache__/
 __pycache__/
+ theme/static/
