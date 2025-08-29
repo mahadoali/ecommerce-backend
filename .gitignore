@@ -1,4 +1,7 @@
 
 tailwindcss
 
-theme
+
+theme/static_src/dist/
+
+theme/**/__pycache__/
